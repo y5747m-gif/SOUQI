@@ -118,3 +118,24 @@ test('saved Azhar profile and progress restore; invalid profile falls back safel
  }finally{dom.window.close();}
  }
 });
+
+test('personal curriculum plan is escaped, persists, and is scoped by profile and term', async()=>{
+ const dom=await app({grade:'1',system:'azhar',branch:'علمي',tasks:[]});
+ try{
+  const d=dom.window.document;
+  const add=title=>{d.querySelector('#plan-title').value=title;d.querySelector('#curriculum-plan-form').dispatchEvent(new dom.window.Event('submit',{bubbles:true,cancelable:true}));};
+  add('<img src=x onerror=alert(1)>');
+  assert.equal(d.querySelector('.plan-item img'),null);
+  assert.ok(d.querySelector('.plan-item b').textContent.includes('<img'));
+  const check=d.querySelector('[data-plan-check]');check.checked=true;check.dispatchEvent(new dom.window.Event('change',{bubbles:true}));
+  assert.ok(d.querySelector('#curriculum-plan [role=status]').textContent.includes('١ من ١'));
+  change(dom,'#plan-term','الثاني');assert.equal(d.querySelectorAll('.plan-item').length,0);
+  add('درس الترم الثاني');
+  change(dom,'#branch','أدبي');assert.equal(d.querySelectorAll('.plan-item').length,0);
+  change(dom,'#branch','علمي');assert.equal(d.querySelector('.plan-item b').textContent,'درس الترم الثاني');
+  change(dom,'#plan-term','الأول');assert.equal(d.querySelector('[data-plan-check]').checked,true);
+  d.querySelector('[data-plan-delete]').click();assert.equal(d.querySelectorAll('.plan-item').length,0);
+  const saved=JSON.parse(dom.window.localStorage.getItem('nova-secondary-foundation-v1'));
+  assert.equal(saved.curriculumPlan.length,1);assert.equal(saved.curriculumPlan[0].term,'الثاني');
+ }finally{dom.window.close();}
+});

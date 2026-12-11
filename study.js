@@ -8,6 +8,7 @@ const names = { '1':'الأول الثانوي', '2':'الثاني الثانو�
 if (!names[data.grade]) data.grade = '1';
 if (!EDUCATION[data.system]) data.system = 'general';
 if (!Array.isArray(data.completed)) data.completed=[];
+if (!Array.isArray(data.curriculumPlan)) data.curriculumPlan=[];
 function save(){ try { localStorage.setItem(key, JSON.stringify(data)); } catch (_) {} }
 function localDate(){ const d = new Date(); return [d.getFullYear(), String(d.getMonth()+1).padStart(2,'0'), String(d.getDate()).padStart(2,'0')].join('-'); }
 const AR_DIGITS='٠١٢٣٤٥٦٧٨٩';
@@ -70,7 +71,24 @@ function renderCatalog(){
  save();
  $('#subject-catalog').innerHTML=`<div class="subject-heading"><div><span class="eyebrow">دليل المواد · ${system.name}</span><h2>مواد ${names[data.grade]}</h2><p>قائمة تخطيط استرشادية، وليست اعتمادًا لتوزيع العام الحالي. راجع ${data.system==='azhar'?'معهدك وقطاع المعاهد الأزهرية؛ وقد تختلف تفاصيل الفقه والمواد الإضافية بحسب المذهب والمعهد':'مدرستك وأحدث قرارات الوزارة'}. الشروح المتاحة تأسيسية مشتركة بين الصفوف، وليست توزيعًا رسميًا للمنهج.</p></div></div><div class="branch-control"><label for="branch">الشعبة</label><select id="branch">${choices.map(c=>`<option ${c===data.branch?'selected':''}>${c}</option>`).join('')}</select><span>${ar(groups[data.branch].length)} مادة في الدليل</span><a class="add-link" style="margin:0" href="${system.url}" target="_blank" rel="noopener noreferrer">${system.source} ↗</a></div><div class="subject-grid">${groups[data.branch].map((name,i)=>{const lessons=subjectLessons(name);return `<article class="subject-tile"><span class="feature-icon ${['lilac','peach','mint','yellow'][i%4]}"><span aria-hidden="true" style="font-size:20px;line-height:1">${subjectEmoji(name)}</span></span><b>${name}</b><small>${ar(lessons.length)} درس تأسيسي · شرح ومثال وتدريب</small><button class="btn secondary" data-subject="${escapeText(name)}">تصفّح المادة ←</button><a href="${system.url}" target="_blank" rel="noopener noreferrer">المصدر الرسمي ↗</a></article>`;}).join('')}</div>`;
  $('#branch').onchange=e=>{data.branch=e.target.value;save();renderCatalog();renderLessons();renderQuizList();};
+ renderCurriculumPlan();
 }
+// The student enters titles from their own book; these are not a verified syllabus.
+let planTerm = 'الأول';
+function renderCurriculumPlan(){
+ const container=$('#curriculum-plan');
+ const subjects=profileSubjects(data);
+ const entries=data.curriculumPlan.filter(item=>item && item.system===data.system && item.grade===data.grade && item.branch===data.branch && item.term===planTerm);
+ const done=entries.filter(item=>item.done).length;
+ container.innerHTML=`<div class="plan-heading"><div><span class="eyebrow">من كتابك إلى خطتك</span><h2>دروس المنهج بتاعك</h2><p>اكتب عناوين الدروس من كتابك أو توزيع مدرستك للعام الحالي. القائمة دي من إضافتك، مش منهج معتمد من المنصة. راجع المذهب واللغة المقررين عليك.</p></div><label>الترم <select id="plan-term"><option ${planTerm==='الأول'?'selected':''}>الأول</option><option ${planTerm==='الثاني'?'selected':''}>الثاني</option></select></label></div>
+ <form id="curriculum-plan-form" class="curriculum-plan-form"><label>المادة<select id="plan-subject">${subjects.map(name=>`<option>${escapeText(name)}</option>`).join('')}</select></label><label>عنوان الدرس من كتابك<input id="plan-title" maxlength="160" required placeholder="مثال: عنوان الدرس كما في الكتاب"></label><button class="btn primary" type="submit">أضف الدرس</button></form>
+ <p class="quiz-meta" role="status">${ar(done)} من ${ar(entries.length)} دروس تمت مراجعتها · محفوظة على هذا الجهاز للصف والشعبة والترم</p>
+ <div class="plan-list">${entries.length?entries.map(item=>`<article class="plan-item"><label><input type="checkbox" data-plan-check="${escapeText(item.id)}" ${item.done?'checked':''}><span><b>${escapeText(item.title)}</b><small>${escapeText(item.subject)}</small></span></label><div><button type="button" class="btn secondary" data-subject="${escapeText(item.subject)}">مراجعة تأسيسية ←</button><button type="button" class="plan-delete" data-plan-delete="${escapeText(item.id)}" aria-label="حذف ${escapeText(item.title)}">حذف</button></div></article>`).join(''):'<p class="plan-empty">لسه مفيش دروس في الترم ده. افتح كتابك وأضف أول عنوان.</p>'}</div>`;
+ $('#plan-term').onchange=e=>{planTerm=e.target.value;renderCurriculumPlan();};
+ $('#curriculum-plan-form').onsubmit=e=>{e.preventDefault();const title=$('#plan-title').value.trim(), subject=$('#plan-subject').value;if(!title || !subjects.includes(subject))return;data.curriculumPlan.push({id:Date.now().toString(36)+Math.random().toString(36).slice(2),system:data.system,grade:data.grade,branch:data.branch,term:planTerm,subject,title,done:false});save();renderCurriculumPlan();};
+}
+document.addEventListener('change',e=>{const id=e.target.dataset.planCheck;if(!id)return;const entry=data.curriculumPlan.find(item=>item.id===id && item.system===data.system && item.grade===data.grade && item.branch===data.branch && item.term===planTerm);if(entry){entry.done=e.target.checked;save();renderCurriculumPlan();}});
+document.addEventListener('click',e=>{const button=e.target.closest('[data-plan-delete]');if(!button)return;const index=data.curriculumPlan.findIndex(item=>item.id===button.dataset.planDelete && item.system===data.system && item.grade===data.grade && item.branch===data.branch && item.term===planTerm);if(index!==-1){data.curriculumPlan.splice(index,1);save();renderCurriculumPlan();}});
 for (const lesson of LESSONS) BANK['اختبار: ' + lesson.title] = lesson.questions;
 let lessonFilter='الكل', lessonSearch='';
 function availableLessons(){const ids=new Set(profileSubjects(data).flatMap(n=>subjectLessons(n).map(l=>l.id)));return LESSONS.filter(l=>ids.has(l.id));}
