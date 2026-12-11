@@ -1,40 +1,38 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { readFile, writeFile } from 'node:fs/promises';
-import { tmpdir } from 'node:os';
-import { join } from 'node:path';
-import { spawnSync } from 'node:child_process';
-
+import { readFile } from 'node:fs/promises';
+import { Script } from 'node:vm';
 const html = await readFile(new URL('../index.html', import.meta.url), 'utf8');
-const manifest = JSON.parse(await readFile(new URL('../manifest.webmanifest', import.meta.url), 'utf8'));
-const sw = await readFile(new URL('../sw.js', import.meta.url), 'utf8');
+const js = await readFile(new URL('../study.js', import.meta.url), 'utf8');
+test('secondary school foundation exposes its pages and grades', () => {
+  for (const page of ['home','curriculum','planner','exams','focus']) assert.match(html, new RegExp(`id="${page}"`));
+  for (const grade of ['الأول الثانوي','الثاني الثانوي','الثالث الثانوي']) assert.ok(html.includes(grade));
+});
+test('links to official resources and labels unfinished content', () => {
+  assert.match(html, /https:\/\/studentbooks\.moe\.gov\.eg\//);
+  assert.match(html, /https:\/\/moe\.gov\.eg\/ar\/elearningenterypage\/e-learning/);
+  assert.match(html, /وليست امتحانات رسمية أو تغطية كاملة للمنهج/);
+});
+test('application script parses', () => assert.doesNotThrow(() => new Script(js)));
 
-test('NOVA STUDY dashboard exposes the Arabic study experience', () => {
-  for (const phrase of ['NOVA STUDY', 'موادي الدراسية', 'خطة اليوم', 'آخر الملفات', 'مساعدك الدراسي الذكي', 'الإحصائيات']) {
-    assert.match(html, new RegExp(phrase));
+test('question bank has valid answer indices', async () => {
+  const source = await readFile(new URL('../question-bank.js', import.meta.url), 'utf8');
+  const { runInNewContext } = await import('node:vm');
+  const bank = runInNewContext(source + '\nBANK');
+  for (const questions of Object.values(bank)) for (const q of questions) {
+    assert.ok(q.q && q.explain);
+    assert.ok(Number.isInteger(q.answer) && q.answer >= 0 && q.answer < q.options.length);
   }
 });
 
-test('desktop and mobile navigation are available', () => {
-  assert.match(html, /class="sidebar"/);
-  assert.match(html, /class="mobile-bottom"/);
-  assert.match(html, /data-nav="subjects"/);
-  assert.match(html, /data-action="assistant"/);
-});
-
-test('embedded JavaScript is syntactically valid', async () => {
-  const script = html.match(/<script>([\s\S]*)<\/script>/)?.[1];
-  assert.ok(script && script.length > 5000);
-  const file = join(tmpdir(), 'nova-index-check.js');
-  await writeFile(file, script);
-  const result = spawnSync(process.execPath, ['--check', file], {encoding: 'utf8'});
-  assert.equal(result.status, 0, result.stderr);
-});
-
-test('PWA manifest and offline cache use NOVA branding', () => {
-  assert.equal(manifest.short_name, 'NOVA STUDY');
-  assert.equal(manifest.dir, 'rtl');
-  assert.equal(manifest.theme_color, '#070B24');
-  assert.ok(manifest.icons.some(icon => icon.src === 'nova-icon-512.png'));
-  assert.match(sw, /nova-books\.webp/);
+test('lessons each contain explanations and valid multiple-choice exercises', async () => {
+  const source = await readFile(new URL('../lessons.js', import.meta.url), 'utf8');
+  const { runInNewContext } = await import('node:vm');
+  const lessons = runInNewContext(source + '\nLESSONS');
+  assert.equal(lessons.length, 12);
+  assert.equal(new Set(lessons.map(l => l.id)).size, lessons.length);
+  for (const lesson of lessons) {
+    assert.ok(lesson.points.length && lesson.questions.length);
+    for (const q of lesson.questions) assert.ok(q.explain && Number.isInteger(q.answer) && q.answer >= 0 && q.answer < q.options.length);
+  }
 });
