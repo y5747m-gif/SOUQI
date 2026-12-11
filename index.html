@@ -1,21 +1,527 @@
 <!doctype html>
 <html lang="ar" dir="rtl">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#101a43">
-<meta name="description" content="مساحة مذاكرتك للثانوي العام والأزهري"><title>نوفا | رحلتك تبدأ بخطوة</title>
-<link rel="manifest" href="manifest.webmanifest"><link rel="stylesheet" href="study.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#16123f">
+<meta name="description" content="مساحة مذاكرتك للثانوي العام والأزهري">
+<title>نوفا | رحلتك تبدأ بخطوة</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/svg+xml" href="nova-icon.svg">
+<link rel="apple-touch-icon" href="nova-icon-192.png">
+<link rel="stylesheet" href="study.css">
 </head>
 <body>
+<a class="skip-link" href="#home">تخطَّ إلى المحتوى</a>
 <div class="app">
-<aside class="sidebar"><a class="brand" href="#home"><span class="brand-mark">✳</span><span>نوفا <small>NOVA STUDY</small></span></a><div class="side-label">مساحتك الدراسية</div><nav class="nav" aria-label="التنقل الرئيسي"><a href="#home" data-page="home">⌂ <span>الرئيسية</span></a><a href="#curriculum" data-page="curriculum">▤ <span>المناهج والمواد</span></a><a href="#lessons" data-page="lessons">◈ <span>الدروس</span></a><a href="#planner" data-page="planner">▦ <span>خطة المذاكرة</span></a><a href="#exams" data-page="exams">✓ <span>الامتحانات</span></a><a href="#focus" data-page="focus">◷ <span>ركن المذاكرة</span></a></nav><div class="side-bottom"><div class="side-star">✦</div><b>كل خطوة بتفرق</b><p>مفيش إنجاز صغير، المهم إنك تبدأ وتكمل.</p><a href="#focus">ابدأ جلسة تركيز ←</a></div><div class="side-footer">صُنع لرحلتك التعليمية ♡</div></aside>
-<main class="main"><header class="topbar"><div><span class="top-kicker">مساحتك للتعلّم والنمو</span><strong>أهلًا بيك في نوفا <span>✳</span></strong></div><div class="top-actions"><label for="education-system">نوع التعليم</label><select id="education-system"><option value="general">الثانوي العام</option><option value="azhar">الثانوي الأزهري</option></select><label for="grade">صفك الدراسي</label><select id="grade"><option value="1">الأول الثانوي</option><option value="2">الثاني الثانوي</option><option value="3">الثالث الثانوي</option></select><div class="avatar">ن</div></div></header>
-<div class="content"><div id="home" class="page"><div class="breadcrumb">مساحتي <span>/</span> الرئيسية</div><section class="hero"><div class="hero-copy"><div class="hero-tag"><span>✦</span> مستقبل كبير بيبدأ بخطوة صغيرة</div><h1>مذاكرتك، على <em>طريقتك.</em></h1><p>كل اللي تحتاجه عشان تنظم وقتك وتبدأ رحلتك الدراسية بثقة، في مكان واحد.</p><div class="hero-buttons"><a class="btn primary" href="#planner">خطط ليومك <span>←</span></a><a class="btn ghost" href="#curriculum">استكشف مناهجك <span>↗</span></a></div></div><div class="hero-art" aria-hidden="true"><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="art-star star-one">✦</div><div class="art-star star-two">✳</div><div class="art-star star-three">✧</div><div class="art-disc"><div class="book-illustration"><span>✦</span><b>رحلتك<br>تبدأ هنا</b><small>NOVA STUDY</small></div></div><div class="floating-note">✧ &nbsp; أنت قدّها!</div></div></section>
-<div class="overview"><div><span class="eyebrow">نظرة سريعة</span><h2>رحلتك النهارده <span>✦</span></h2><p>كل يوم فرصة جديدة تقرّبك من هدفك.</p></div><div class="date-chip" id="today"></div></div><div class="stat-grid"><div class="stat"><div class="stat-icon lilac">▤</div><div><small>المرحلة الدراسية</small><strong class="grade-name">الأول الثانوي</strong></div></div><div class="stat"><div class="stat-icon peach">☷</div><div><small>مهام اليوم</small><strong id="task-count">٠ مهمة</strong></div></div><div class="stat"><div class="stat-icon mint">✓</div><div><small>أنجزت منها</small><strong id="done-count">٠ مهمة</strong></div></div><div class="stat"><div class="stat-icon yellow">◷</div><div><small>وقت التركيز</small><strong>على راحتك</strong></div></div></div>
-<div class="home-grid"><section class="panel journey"><div class="section-heading"><div><span class="eyebrow">ابدأ من هنا</span><h2>كل اللي تحتاجه، في مكان واحد</h2><p>اختار خطوتك الجاية وابدأ على مهلك.</p></div></div><div class="feature-grid"><a href="#curriculum" class="feature"><span class="feature-icon lilac">▤</span><span><b>المناهج والمواد</b><small>وصل لكتبك ومصادرك الرسمية</small></span><i>←</i></a><a href="#planner" class="feature"><span class="feature-icon peach">▦</span><span><b>خطة المذاكرة</b><small>نظم يومك خطوة بخطوة</small></span><i>←</i></a><a href="#exams" class="feature"><span class="feature-icon mint">✓</span><span><b>الامتحانات</b><small>استعد واختبر معلوماتك</small></span><i>←</i></a><a href="#focus" class="feature"><span class="feature-icon yellow">◷</span><span><b>ركن المذاكرة</b><small>وقت هادي، وتركيز أكتر</small></span><i>←</i></a></div></section><section class="panel today-panel"><div class="section-heading"><div><span class="eyebrow">خطوة بخطوة</span><h2>خطة النهارده</h2></div><a href="#planner">عرض الكل ←</a></div><div id="home-tasks"></div><a class="add-link" href="#planner">＋ أضف مهمة جديدة</a></section></div><div class="bottom-note"><span>✦</span><div><b>مش لازم تخلص كل حاجة النهارده.</b><small>ابدأ بحاجة واحدة، والباقي هييجي خطوة بخطوة.</small></div><a href="#focus">يلا نبدأ ←</a></div></div>
-<div id="curriculum" class="page hidden"><div class="breadcrumb">مساحتي <span>/</span> المناهج والمواد</div><div class="page-heading"><span class="eyebrow">مصادرك الدراسية</span><h1>المناهج والمواد 📚</h1><p>ابدأ بالمصدر الرسمي المناسب لـ <b class="grade-name"></b>، واختار المادة والشعبة المناسبة لنوع تعليمك.</p></div><div id="subject-catalog"></div><div class="notice">✦ &nbsp; كل مادة مرتبطة بدروس تأسيسية وأمثلة وتدريبات متاحة داخل المنصة. تغطية الكتب الرسمية كاملة لم تكتمل بعد؛ راجع مصدر نوع تعليمك والمذهب واللغة المقررين عليك.</div><div class="resource-grid"><article class="panel resource"><span class="feature-icon peach">▤</span><h2>قطاع المعاهد الأزهرية</h2><p>مرجع أخبار التعليم الأزهري والمناهج. تأكد من الصف والشعبة والمذهب والسنة الدراسية في معهدك.</p><a class="btn primary" href="https://azhar.eg/education" target="_blank" rel="noopener noreferrer">افتح قطاع المعاهد ↗</a></article><article class="panel resource"><span class="feature-icon lilac">▤</span><h2>الكتب الدراسية الرسمية</h2><p>بوابة وزارة التربية والتعليم للمناهج والكتب الدراسية. اختار صفك ومادتك والسنة الدراسية من البوابة.</p><a class="btn primary" href="https://studentbooks.moe.gov.eg/" target="_blank" rel="noopener noreferrer">افتح بوابة الكتب ↗</a></article><article class="panel resource"><span class="feature-icon mint">✧</span><h2>المواد التعليمية والتدريبية</h2><p>مصادر التعلم والتدريبات المنشورة على موقع وزارة التربية والتعليم.</p><a class="btn secondary" href="https://moe.gov.eg/ar/elearningenterypage/e-learning" target="_blank" rel="noopener noreferrer">افتح مصادر التعلم ↗</a></article></div><div class="panel info-panel"><h3>قبل ما تبدأ</h3><p>المواد والتقسيمات ممكن تختلف حسب السنة الدراسية والشعبة. تأكد من أحدث نسخة على موقع الوزارة أو من مدرستك.</p></div></div>
-<div id="lessons" class="page hidden"><div class="breadcrumb">مساحتي <span>/</span> مكتبة الدروس</div><div class="page-heading"><span class="eyebrow">اتعلم خطوة بخطوة</span><h1>مكتبة الدروس 📖</h1><p>شرح خطوة بخطوة، أمثلة محلولة، ملخصات وتدريبات للمفاهيم الأساسية في العام والأزهري.</p></div><div class="notice">المكتبة بداية لمراجعة المفاهيم، وليست منهجًا كاملًا أو بديلًا عن كتاب الوزارة. تحقق من مناسبة الدرس لصفك وسنتك الدراسية.</div><div id="lessons-app"></div></div>
-<div id="planner" class="page hidden"><div class="breadcrumb">مساحتي <span>/</span> خطة المذاكرة</div><div class="page-heading"><span class="eyebrow">يوم منظم، بال أهدى</span><h1>خطة مذاكرتك 🗓️</h1><p>اكتب مهامك بنفسك، وخلّي كل خطوة واضحة قدامك.</p></div><div class="planner-grid"><section class="panel form-panel"><h2>أضف مهمة</h2><p>اختار مهمة صغيرة تقدر تبدأ بيها.</p><form id="task-form"><label for="task-title">هتذاكر إيه؟</label><input id="task-title" maxlength="100" required placeholder="مثال: مراجعة درس في اللغة العربية"><label for="task-date">اليوم</label><input type="date" id="task-date" required><button class="btn primary" type="submit">＋ إضافة للخطة</button></form><small>مهامك محفوظة على هذا الجهاز فقط.</small></section><section class="panel list-panel"><div class="section-heading"><div><span class="eyebrow">قائمتك</span><h2>مهامك الدراسية</h2></div></div><div id="all-tasks"></div></section></div></div>
-<div id="exams" class="page hidden"><div class="breadcrumb">مساحتي <span>/</span> الامتحانات</div><div class="page-heading"><span class="eyebrow">استعد بثقة</span><h1>الامتحانات والتدريبات ✍️</h1><p>مساحة مخصصة للتدرب على المنهج ومراجعة مستواك.</p></div><div class="exam-layout"><section class="panel exam-main"><div class="section-heading"><div><span class="eyebrow">اختبر نفسك</span><h2>تدريبات تفاعلية</h2><p>اختار مادة وابدأ تدريبًا قصيرًا مع التصحيح الفوري.</p></div></div><div class="notice">الأسئلة الموجودة تدريبات تأسيسية محدودة من إعداد المنصة، وليست امتحانات رسمية أو تغطية كاملة للمنهج. راجع النماذج الرسمية أدناه للمزيد.</div><div id="quiz-app"></div></section><aside class="panel exam-resources"><span class="eyebrow">مصادر رسمية</span><h2>مصادر العام والأزهري</h2><a href="https://azhar.eg/education" target="_blank" rel="noopener noreferrer">قطاع المعاهد الأزهرية ↗</a><p>اختار النموذج المناسب لصفك، وتأكد من السنة والمنهج قبل الحل.</p><a href="https://moe.gov.eg/ar/guide_models1_2sec" target="_blank" rel="noopener noreferrer">نماذج أولى وتانية ثانوي ↗</a><a href="https://ellibrary.moe.gov.eg/" target="_blank" rel="noopener noreferrer">المكتبة الإلكترونية والنماذج ↗</a><a href="https://moe.gov.eg/ar/models2025/" target="_blank" rel="noopener noreferrer">نماذج ثالثة ثانوي ٢٠٢٥ ↗</a><a href="https://moe.gov.eg/ar/elearningenterypage/e-learning" target="_blank" rel="noopener noreferrer">التدريبات والتقييمات ↗</a></aside></div></div>
-<div id="focus" class="page hidden"><div class="breadcrumb">مساحتي <span>/</span> ركن المذاكرة</div><div class="page-heading"><span class="eyebrow">وقت ليك ولهدفك</span><h1>ركن المذاكرة ☕</h1><p>ابعد المشتتات، خد نفس، وابدأ جلسة تركيز على راحتك.</p></div><div class="focus-grid"><section class="panel timer-panel"><span class="eyebrow">جلسة تركيز</span><div class="timer-ring"><div><strong id="timer">25:00</strong><small id="timer-status">جاهز تبدأ؟</small></div></div><div class="timer-controls"><button class="btn primary" id="timer-start">ابدأ التركيز</button><button class="btn secondary" id="timer-reset">إعادة</button></div><p>٢٥ دقيقة تركيز، وبعدها خد استراحة قصيرة.</p></section><section class="panel tips-panel"><span class="feature-icon yellow">✦</span><h2>جهّز مساحتك</h2><p>خطوات بسيطة تساعدك تستفيد من وقتك:</p><ul><li>اختار مهمة واحدة تركز عليها.</li><li>حط موبايلك بعيد أو فعّل وضع التركيز.</li><li>جهّز مية وكل اللي هتحتاجه.</li><li>افتكر تاخد استراحة بعد الجلسة.</li></ul><a href="#planner" class="add-link">شوف خطة مذاكرتك ←</a></section></div></div>
-<footer>نوفا للدراسة <span>✦</span> معاك في كل خطوة <span class="footer-left">الثانوي العام والأزهري</span></footer></div></main></div>
-<script src="question-bank.js"></script><script src="lessons.js"></script><script src="extra-lessons.js"></script><script src="curriculum.js"></script><script src="study.js"></script></body></html>
+
+<!-- ======================= الشريط الجانبي ======================= -->
+<aside class="sidebar">
+  <a class="brand" href="#home">
+    <span class="brand-mark">
+      <svg viewBox="0 0 40 40" width="40" height="40" aria-hidden="true">
+        <rect width="40" height="40" rx="13" fill="url(#brandGrad)"/>
+        <path d="M12 27.5V16.8c0-.6.4-1.1 1-1.2 3-.6 5.3.1 7 1.6 1.7-1.5 4-2.2 7-1.6.6.1 1 .6 1 1.2v10.7c-2.9-.5-5.2.1-7 1.5-1.8-1.4-4.1-2-7-1.5Z" fill="#fff" opacity=".96"/>
+        <path d="M20 17.4v12" stroke="#5b4bf5" stroke-width="1.6" stroke-linecap="round"/>
+        <path d="m27.6 7.4.9 2.4 2.4.9-2.4.9-.9 2.4-.9-2.4-2.4-.9 2.4-.9z" fill="#ffd062"/>
+        <defs>
+          <linearGradient id="brandGrad" x1="0" y1="0" x2="1" y2="1">
+            <stop stop-color="#7c5cff"/><stop offset="1" stop-color="#4a37e0"/>
+          </linearGradient>
+        </defs>
+      </svg>
+    </span>
+    <span class="brand-text">نوفا<small>NOVA STUDY</small></span>
+  </a>
+
+  <div class="side-label">مساحتك الدراسية</div>
+  <nav class="nav" aria-label="التنقل الرئيسي">
+    <a href="#home" data-page="home" class="active">
+      <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 10.6 12 3.5l8.5 7.1"/><path d="M5.5 9.6V20.5h13V9.6"/><path d="M9.9 20.5v-5.6h4.2v5.6"/></svg>
+      <span>الرئيسية</span>
+    </a>
+    <a href="#curriculum" data-page="curriculum" aria-label="المناهج والمواد">
+      <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3.2" y="4" width="7.2" height="16" rx="2.2"/><rect x="13.6" y="4" width="7.2" height="16" rx="2.2"/><path d="M6 8.4h1.6M16.4 8.4H18M6 12.2h1.6M16.4 12.2H18"/></svg>
+      <span><i class="lbl">المناهج والمواد</i><i class="lbl-short">المناهج</i></span>
+    </a>
+    <a href="#lessons" data-page="lessons">
+      <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6.6C10.3 5 7.8 4.4 4 5v13c3.8-.6 6.3 0 8 1.6 1.7-1.6 4.2-2.2 8-1.6V5c-3.8-.6-6.3 0-8 1.6Z"/><path d="M12 6.6V19.6"/></svg>
+      <span>الدروس</span>
+    </a>
+    <a href="#planner" data-page="planner" aria-label="خطة المذاكرة">
+      <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3.4" y="5.2" width="17.2" height="15.4" rx="3"/><path d="M8.2 3.2v4M15.8 3.2v4M3.4 10.2h17.2"/><path d="m9.2 15.2 2 2 3.8-4"/></svg>
+      <span><i class="lbl">خطة المذاكرة</i><i class="lbl-short">الخطة</i></span>
+    </a>
+    <a href="#exams" data-page="exams">
+      <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4.6h6M8.4 6.4H5.8a2 2 0 0 0-2 2v10.4a2 2 0 0 0 2 2h12.4a2 2 0 0 0 2-2V8.4a2 2 0 0 0-2-2h-2.6"/><rect x="9" y="2.8" width="6" height="3.8" rx="1.4"/><path d="m9.4 13.8 2 2 3.6-4"/></svg>
+      <span>الامتحانات</span>
+    </a>
+    <a href="#focus" data-page="focus" aria-label="ركن المذاكرة">
+      <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="13.6" r="7.8"/><path d="M12 9.6v4.2l2.7 1.7M9.6 2.6h4.8"/></svg>
+      <span><i class="lbl">ركن المذاكرة</i><i class="lbl-short">التركيز</i></span>
+    </a>
+  </nav>
+
+  <div class="side-bottom">
+    <span class="side-star" aria-hidden="true">✦</span>
+    <b>كل خطوة بتفرق</b>
+    <p>مفيش إنجاز صغير، المهم إنك تبدأ وتكمل.</p>
+    <a href="#focus">
+      <svg class="ico ico-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.4v13.2L19 12Z"/></svg>
+      ابدأ جلسة تركيز
+    </a>
+  </div>
+  <div class="side-footer">صُنع لرحلتك التعليمية ♡</div>
+</aside>
+
+<!-- ======================= المحتوى ======================= -->
+<main class="main">
+  <header class="topbar">
+    <a class="mobile-brand" href="#home" aria-label="نوفا — الرئيسية">
+      <span class="mobile-mark">✦</span> نوفا
+    </a>
+    <div class="topbar-title">
+      <span class="top-kicker">مساحتك للتعلّم والنمو</span>
+      <strong>أهلًا بيك في نوفا <span class="spark">✦</span></strong>
+    </div>
+    <div class="top-actions">
+      <div class="field">
+        <label for="education-system">نوع التعليم</label>
+        <select id="education-system">
+          <option value="general">الثانوي العام</option>
+          <option value="azhar">الثانوي الأزهري</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="grade">صفك الدراسي</label>
+        <select id="grade">
+          <option value="1">الأول الثانوي</option>
+          <option value="2">الثاني الثانوي</option>
+          <option value="3">الثالث الثانوي</option>
+        </select>
+      </div>
+      <span class="top-sep" aria-hidden="true"></span>
+      <button class="icon-btn" type="button" aria-label="تذكير المذاكرة">
+        <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.2a6 6 0 0 1 12 0c0 4.8 2 5.9 2 5.9H4s2-1.1 2-5.9"/><path d="M10 19.2a2.4 2.4 0 0 0 4 0"/></svg>
+        <i></i>
+      </button>
+      <div class="avatar" title="حسابك">ن</div>
+    </div>
+  </header>
+
+  <div class="content">
+
+    <!-- ======================= الرئيسية ======================= -->
+    <div id="home" class="page">
+      <div class="breadcrumb">مساحتي <span>/</span> الرئيسية</div>
+
+      <section class="hero">
+        <div class="hero-glow g1"></div>
+        <div class="hero-glow g2"></div>
+        <div class="hero-dots"></div>
+        <div class="hero-copy">
+          <div class="hero-tag"><span>✦</span> مستقبل كبير بيبدأ بخطوة صغيرة</div>
+          <h1>مذاكرتك، على <em>طريقتك.</em></h1>
+          <p>كل اللي تحتاجه عشان تنظم وقتك وتبدأ رحلتك الدراسية بثقة، في مكان واحد.</p>
+          <div class="hero-buttons">
+            <a class="btn primary" href="#planner">
+              خطط ليومك
+              <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M19.5 12H4.5"/><path d="m10.5 6-6 6 6 6"/></svg>
+            </a>
+            <a class="btn ghost" href="#curriculum">استكشف مناهجك <span aria-hidden="true">↗</span></a>
+          </div>
+          <div class="hero-meta">
+            <span><b>٣٣</b> درس تأسيسي</span>
+            <span><b>٥٧</b> سؤال تدريب</span>
+            <span><b>٢</b> نظام تعليمي</span>
+          </div>
+        </div>
+
+        <div class="hero-art" aria-hidden="true">
+          <div class="stage-ring r1"></div>
+          <div class="stage-ring r2"></div>
+          <div class="mock">
+            <div class="mock-top">
+              <span class="mock-dot"></span>
+              <div class="mock-title"><b>خطة النهارده</b><i></i></div>
+              <span class="mock-pill">٣ / ٥</span>
+            </div>
+            <div class="mock-body">
+              <div class="mock-bars"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+              <div class="mock-ring">
+                <svg viewBox="0 0 46 46">
+                  <circle cx="23" cy="23" r="18" fill="none" stroke="#ece9ff" stroke-width="5"/>
+                  <circle cx="23" cy="23" r="18" fill="none" stroke="url(#ringGrad)" stroke-width="5" stroke-linecap="round" stroke-dasharray="81 113" transform="rotate(-90 23 23)"/>
+                  <defs>
+                    <linearGradient id="ringGrad" x1="0" y1="0" x2="1" y2="1">
+                      <stop stop-color="#7c5cff"/><stop offset="1" stop-color="#ff8a5c"/>
+                    </linearGradient>
+                  </defs>
+                </svg>
+                <b>٧٢٪</b>
+              </div>
+            </div>
+            <div class="mock-foot"><span></span><span></span><span></span></div>
+          </div>
+          <div class="float-chip chip-a">
+            <svg class="ico ico-sm" viewBox="0 0 24 24"><path d="M12 3s5 4.4 5 8.8a5 5 0 0 1-10 0C7 10.3 7.7 8.8 8.6 7.5c.1 1.5 1.4 2.1 2.4.9C12 7 12.6 4.6 12 3Z"/></svg>
+            ٧ أيام متتالية
+          </div>
+          <div class="float-chip chip-b">
+            <svg class="ico ico-sm" viewBox="0 0 24 24"><path d="m4.5 12.5 5 5 10-11"/></svg>
+            ١٢ إجابة صح
+          </div>
+          <div class="float-chip chip-c">
+            <svg class="ico ico-sm" viewBox="0 0 24 24"><circle cx="12" cy="13.4" r="7.6"/><path d="M12 9.6v4l2.6 1.6M9.8 2.8h4.4"/></svg>
+            ٢٥:٠٠
+          </div>
+          <span class="art-star s1">✦</span>
+          <span class="art-star s2">✧</span>
+        </div>
+      </section>
+
+      <div class="overview">
+        <div>
+          <span class="eyebrow">نظرة سريعة</span>
+          <h2>رحلتك النهارده <span class="spark">✦</span></h2>
+          <p>كل يوم فرصة جديدة تقرّبك من هدفك.</p>
+        </div>
+        <div class="date-chip" id="today"></div>
+      </div>
+
+      <div class="stat-grid">
+        <div class="stat">
+          <div class="stat-icon lilac">
+            <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m2.8 8.6 9.2-4 9.2 4-9.2 4z"/><path d="M6.4 10.5v5.2c0 1.7 2.5 3 5.6 3s5.6-1.3 5.6-3v-5.2"/></svg>
+          </div>
+          <div><small>المرحلة الدراسية</small><strong class="grade-name">الأول الثانوي</strong></div>
+        </div>
+        <div class="stat">
+          <div class="stat-icon peach">
+            <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3.4" y="4.6" width="17.2" height="16" rx="3"/><path d="M8 2.8v3.6M16 2.8v3.6M3.4 9.8h17.2"/></svg>
+          </div>
+          <div><small>مهام اليوم</small><strong id="task-count">٠ مهمة</strong></div>
+        </div>
+        <div class="stat">
+          <div class="stat-icon mint">
+            <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.6"/><path d="m8.2 12.4 2.6 2.6 5-5.6"/></svg>
+          </div>
+          <div><small>أنجزت منها</small><strong id="done-count">٠ مهمة</strong></div>
+        </div>
+        <div class="stat">
+          <div class="stat-icon yellow">
+            <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="13.4" r="7.6"/><path d="M12 9.6v4l2.6 1.6M9.8 2.8h4.4"/></svg>
+          </div>
+          <div><small>وقت التركيز</small><strong>على راحتك</strong></div>
+        </div>
+      </div>
+
+      <div class="home-grid">
+        <section class="panel journey">
+          <div class="section-heading">
+            <div>
+              <span class="eyebrow">ابدأ من هنا</span>
+              <h2>كل اللي تحتاجه، في مكان واحد</h2>
+              <p>اختار خطوتك الجاية وابدأ على مهلك.</p>
+            </div>
+          </div>
+          <div class="feature-grid">
+            <a href="#curriculum" class="feature">
+              <span class="feature-icon lilac">
+                <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3.2" y="4" width="7.2" height="16" rx="2.2"/><rect x="13.6" y="4" width="7.2" height="16" rx="2.2"/><path d="M6 8.4h1.6M16.4 8.4H18"/></svg>
+              </span>
+              <span class="feature-text"><b>المناهج والمواد</b><small>وصل لكتبك ومصادرك الرسمية</small></span>
+              <i class="feature-arrow" aria-hidden="true">
+                <svg class="ico" viewBox="0 0 24 24"><path d="M19.5 12H4.5"/><path d="m10.5 6-6 6 6 6"/></svg>
+              </i>
+            </a>
+            <a href="#planner" class="feature">
+              <span class="feature-icon peach">
+                <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3.4" y="5.2" width="17.2" height="15.4" rx="3"/><path d="M8.2 3.2v4M15.8 3.2v4M3.4 10.2h17.2"/><path d="m9.2 15.2 2 2 3.8-4"/></svg>
+              </span>
+              <span class="feature-text"><b>خطة المذاكرة</b><small>نظم يومك خطوة بخطوة</small></span>
+              <i class="feature-arrow" aria-hidden="true">
+                <svg class="ico" viewBox="0 0 24 24"><path d="M19.5 12H4.5"/><path d="m10.5 6-6 6 6 6"/></svg>
+              </i>
+            </a>
+            <a href="#exams" class="feature">
+              <span class="feature-icon mint">
+                <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.4 6.4H5.8a2 2 0 0 0-2 2v10.4a2 2 0 0 0 2 2h12.4a2 2 0 0 0 2-2V8.4a2 2 0 0 0-2-2h-2.6"/><path d="m9.4 13.8 2 2 3.6-4"/></svg>
+              </span>
+              <span class="feature-text"><b>الامتحانات</b><small>استعد واختبر معلوماتك</small></span>
+              <i class="feature-arrow" aria-hidden="true">
+                <svg class="ico" viewBox="0 0 24 24"><path d="M19.5 12H4.5"/><path d="m10.5 6-6 6 6 6"/></svg>
+              </i>
+            </a>
+            <a href="#focus" class="feature">
+              <span class="feature-icon yellow">
+                <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="13.4" r="7.6"/><path d="M12 9.6v4l2.6 1.6M9.8 2.8h4.4"/></svg>
+              </span>
+              <span class="feature-text"><b>ركن المذاكرة</b><small>وقت هادي، وتركيز أكتر</small></span>
+              <i class="feature-arrow" aria-hidden="true">
+                <svg class="ico" viewBox="0 0 24 24"><path d="M19.5 12H4.5"/><path d="m10.5 6-6 6 6 6"/></svg>
+              </i>
+            </a>
+          </div>
+        </section>
+
+        <section class="panel today-panel">
+          <div class="section-heading">
+            <div>
+              <span class="eyebrow">خطوة بخطوة</span>
+              <h2>خطة النهارده</h2>
+            </div>
+            <a href="#planner" class="head-link">عرض الكل ←</a>
+          </div>
+          <div class="day-progress">
+            <div class="day-progress-head">
+              <span>إنجاز النهارده</span>
+              <b id="day-percent">٠٪</b>
+            </div>
+            <div class="bar"><i id="day-bar"></i></div>
+          </div>
+          <div id="home-tasks"></div>
+          <a class="add-link" href="#planner">
+            <svg class="ico ico-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+            أضف مهمة جديدة
+          </a>
+        </section>
+      </div>
+
+      <div class="bottom-note">
+        <span class="note-icon" aria-hidden="true">✦</span>
+        <div>
+          <b>مش لازم تخلص كل حاجة النهارده.</b>
+          <small>ابدأ بحاجة واحدة، والباقي هييجي خطوة بخطوة.</small>
+        </div>
+        <a href="#focus">يلا نبدأ ←</a>
+      </div>
+    </div>
+
+    <!-- ======================= المناهج والمواد ======================= -->
+    <div id="curriculum" class="page hidden">
+      <div class="breadcrumb">مساحتي <span>/</span> المناهج والمواد</div>
+      <div class="page-heading">
+        <span class="page-badge lilac" aria-hidden="true">
+          <svg class="ico" viewBox="0 0 24 24"><rect x="3.2" y="4" width="7.2" height="16" rx="2.2"/><rect x="13.6" y="4" width="7.2" height="16" rx="2.2"/><path d="M6 8.4h1.6M16.4 8.4H18"/></svg>
+        </span>
+        <div>
+          <span class="eyebrow">مصادرك الدراسية</span>
+          <h1>المناهج والمواد</h1>
+          <p>ابدأ بالمصدر الرسمي المناسب لـ <b class="grade-name"></b>، واختار المادة والشعبة المناسبة لنوع تعليمك.</p>
+        </div>
+      </div>
+      <div id="subject-catalog"></div>
+      <div class="notice">
+        <span class="notice-icon" aria-hidden="true">✦</span>
+        <p>كل مادة مرتبطة بدروس تأسيسية وأمثلة وتدريبات متاحة داخل المنصة. تغطية الكتب الرسمية كاملة لم تكتمل بعد؛ راجع مصدر نوع تعليمك والمذهب واللغة المقررين عليك.</p>
+      </div>
+      <div class="resource-grid">
+        <article class="panel resource">
+          <span class="feature-icon peach">
+            <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4.2 19.6h15.6M6.4 16.6 5 9.4l4.2 2.8L12 5.4l2.8 6.8L19 9.4l-1.4 7.2z"/></svg>
+          </span>
+          <h2>قطاع المعاهد الأزهرية</h2>
+          <p>مرجع أخبار التعليم الأزهري والمناهج. تأكد من الصف والشعبة والمذهب والسنة الدراسية في معهدك.</p>
+          <a class="btn primary" href="https://azhar.eg/education" target="_blank" rel="noopener noreferrer">افتح قطاع المعاهد ↗</a>
+        </article>
+        <article class="panel resource">
+          <span class="feature-icon lilac">
+            <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6.6C10.3 5 7.8 4.4 4 5v13c3.8-.6 6.3 0 8 1.6 1.7-1.6 4.2-2.2 8-1.6V5c-3.8-.6-6.3 0-8 1.6Z"/><path d="M12 6.6V19.6"/></svg>
+          </span>
+          <h2>الكتب الدراسية الرسمية</h2>
+          <p>بوابة وزارة التربية والتعليم للمناهج والكتب الدراسية. اختار صفك ومادتك والسنة الدراسية من البوابة.</p>
+          <a class="btn primary" href="https://studentbooks.moe.gov.eg/" target="_blank" rel="noopener noreferrer">افتح بوابة الكتب ↗</a>
+        </article>
+        <article class="panel resource">
+          <span class="feature-icon mint">
+            <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 18V6.4a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2V18"/><path d="M4 18a2 2 0 0 0 2 2h13"/><path d="M8.4 9h7.2M8.4 12.6h4.6"/></svg>
+          </span>
+          <h2>المواد التعليمية والتدريبية</h2>
+          <p>مصادر التعلم والتدريبات المنشورة على موقع وزارة التربية والتعليم.</p>
+          <a class="btn secondary" href="https://moe.gov.eg/ar/elearningenterypage/e-learning" target="_blank" rel="noopener noreferrer">افتح مصادر التعلم ↗</a>
+        </article>
+      </div>
+      <div class="panel info-panel">
+        <span class="info-icon" aria-hidden="true">✦</span>
+        <div>
+          <h3>قبل ما تبدأ</h3>
+          <p>المواد والتقسيمات ممكن تختلف حسب السنة الدراسية والشعبة. تأكد من أحدث نسخة على موقع الوزارة أو من مدرستك.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- ======================= الدروس ======================= -->
+    <div id="lessons" class="page hidden">
+      <div class="breadcrumb">مساحتي <span>/</span> مكتبة الدروس</div>
+      <div class="page-heading">
+        <span class="page-badge mint" aria-hidden="true">
+          <svg class="ico" viewBox="0 0 24 24"><path d="M12 6.6C10.3 5 7.8 4.4 4 5v13c3.8-.6 6.3 0 8 1.6 1.7-1.6 4.2-2.2 8-1.6V5c-3.8-.6-6.3 0-8 1.6Z"/><path d="M12 6.6V19.6"/></svg>
+        </span>
+        <div>
+          <span class="eyebrow">اتعلم خطوة بخطوة</span>
+          <h1>مكتبة الدروس</h1>
+          <p>شرح خطوة بخطوة، أمثلة محلولة، ملخصات وتدريبات للمفاهيم الأساسية في العام والأزهري.</p>
+        </div>
+      </div>
+      <div class="notice">
+        <span class="notice-icon" aria-hidden="true">✦</span>
+        <p>المكتبة بداية لمراجعة المفاهيم، وليست منهجًا كاملًا أو بديلًا عن كتاب الوزارة. تحقق من مناسبة الدرس لصفك وسنتك الدراسية.</p>
+      </div>
+      <div id="lessons-app"></div>
+    </div>
+
+    <!-- ======================= خطة المذاكرة ======================= -->
+    <div id="planner" class="page hidden">
+      <div class="breadcrumb">مساحتي <span>/</span> خطة المذاكرة</div>
+      <div class="page-heading">
+        <span class="page-badge peach" aria-hidden="true">
+          <svg class="ico" viewBox="0 0 24 24"><rect x="3.4" y="5.2" width="17.2" height="15.4" rx="3"/><path d="M8.2 3.2v4M15.8 3.2v4M3.4 10.2h17.2"/><path d="m9.2 15.2 2 2 3.8-4"/></svg>
+        </span>
+        <div>
+          <span class="eyebrow">يوم منظم، بال أهدى</span>
+          <h1>خطة مذاكرتك</h1>
+          <p>اكتب مهامك بنفسك، وخلّي كل خطوة واضحة قدامك.</p>
+        </div>
+      </div>
+      <div class="planner-grid">
+        <section class="panel form-panel">
+          <div class="form-head">
+            <span class="feature-icon lilac">
+              <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+            </span>
+            <div><h2>أضف مهمة</h2><p>اختار مهمة صغيرة تقدر تبدأ بيها.</p></div>
+          </div>
+          <form id="task-form">
+            <label for="task-title">هتذاكر إيه؟</label>
+            <input id="task-title" maxlength="100" required placeholder="مثال: مراجعة درس في اللغة العربية">
+            <label for="task-date">اليوم</label>
+            <input type="date" id="task-date" required>
+            <button class="btn primary" type="submit">
+              <svg class="ico ico-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+              إضافة للخطة
+            </button>
+          </form>
+          <small>مهامك محفوظة على هذا الجهاز فقط.</small>
+        </section>
+
+        <section class="panel list-panel">
+          <div class="section-heading">
+            <div>
+              <span class="eyebrow">قائمتك</span>
+              <h2>مهامك الدراسية</h2>
+            </div>
+            <span class="chip" id="all-count"></span>
+          </div>
+          <div id="all-tasks"></div>
+        </section>
+      </div>
+    </div>
+
+    <!-- ======================= الامتحانات ======================= -->
+    <div id="exams" class="page hidden">
+      <div class="breadcrumb">مساحتي <span>/</span> الامتحانات</div>
+      <div class="page-heading">
+        <span class="page-badge mint" aria-hidden="true">
+          <svg class="ico" viewBox="0 0 24 24"><path d="M8.4 6.4H5.8a2 2 0 0 0-2 2v10.4a2 2 0 0 0 2 2h12.4a2 2 0 0 0 2-2V8.4a2 2 0 0 0-2-2h-2.6"/><rect x="9" y="2.8" width="6" height="3.8" rx="1.4"/><path d="m9.4 13.8 2 2 3.6-4"/></svg>
+        </span>
+        <div>
+          <span class="eyebrow">استعد بثقة</span>
+          <h1>الامتحانات والتدريبات</h1>
+          <p>مساحة مخصصة للتدرب على المنهج ومراجعة مستواك.</p>
+        </div>
+      </div>
+      <div class="exam-layout">
+        <section class="panel exam-main">
+          <div class="section-heading">
+            <div>
+              <span class="eyebrow">اختبر نفسك</span>
+              <h2>تدريبات تفاعلية</h2>
+              <p>اختار مادة وابدأ تدريبًا قصيرًا مع التصحيح الفوري.</p>
+            </div>
+          </div>
+          <div class="notice">
+            <span class="notice-icon" aria-hidden="true">✦</span>
+            <p>الأسئلة الموجودة تدريبات تأسيسية محدودة من إعداد المنصة، وليست امتحانات رسمية أو تغطية كاملة للمنهج. راجع النماذج الرسمية أدناه للمزيد.</p>
+          </div>
+          <div id="quiz-app"></div>
+        </section>
+        <aside class="panel exam-resources">
+          <span class="eyebrow">مصادر رسمية</span>
+          <h2>مصادر العام والأزهري</h2>
+          <a href="https://azhar.eg/education" target="_blank" rel="noopener noreferrer">قطاع المعاهد الأزهرية <span>↗</span></a>
+          <p>اختار النموذج المناسب لصفك، وتأكد من السنة والمنهج قبل الحل.</p>
+          <a href="https://moe.gov.eg/ar/guide_models1_2sec" target="_blank" rel="noopener noreferrer">نماذج أولى وتانية ثانوي <span>↗</span></a>
+          <a href="https://ellibrary.moe.gov.eg/" target="_blank" rel="noopener noreferrer">المكتبة الإلكترونية والنماذج <span>↗</span></a>
+          <a href="https://moe.gov.eg/ar/models2025/" target="_blank" rel="noopener noreferrer">نماذج ثالثة ثانوي ٢٠٢٥ <span>↗</span></a>
+          <a href="https://moe.gov.eg/ar/elearningenterypage/e-learning" target="_blank" rel="noopener noreferrer">التدريبات والتقييمات <span>↗</span></a>
+        </aside>
+      </div>
+    </div>
+
+    <!-- ======================= ركن المذاكرة ======================= -->
+    <div id="focus" class="page hidden">
+      <div class="breadcrumb">مساحتي <span>/</span> ركن المذاكرة</div>
+      <div class="page-heading">
+        <span class="page-badge yellow" aria-hidden="true">
+          <svg class="ico" viewBox="0 0 24 24"><circle cx="12" cy="13.6" r="7.8"/><path d="M12 9.6v4.2l2.7 1.7M9.6 2.6h4.8"/></svg>
+        </span>
+        <div>
+          <span class="eyebrow">وقت ليك ولهدفك</span>
+          <h1>ركن المذاكرة</h1>
+          <p>ابعد المشتتات، خد نفس، وابدأ جلسة تركيز على راحتك.</p>
+        </div>
+      </div>
+      <div class="focus-grid">
+        <section class="panel timer-panel">
+          <span class="eyebrow">جلسة تركيز</span>
+          <div class="timer-ring" id="timer-ring">
+            <div class="timer-inner">
+              <strong id="timer">25:00</strong>
+              <small id="timer-status">جاهز تبدأ؟</small>
+            </div>
+          </div>
+          <div class="timer-controls">
+            <button class="btn primary" id="timer-start">
+              <svg class="ico ico-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.4v13.2L19 12Z"/></svg>
+              ابدأ التركيز
+            </button>
+            <button class="btn secondary" id="timer-reset">
+              <svg class="ico ico-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M4.4 12a7.6 7.6 0 1 0 2.9-5.9"/><path d="M4.2 4.2v5.2h5.2"/></svg>
+              إعادة
+            </button>
+          </div>
+          <p>٢٥ دقيقة تركيز، وبعدها خد استراحة قصيرة.</p>
+        </section>
+
+        <section class="panel tips-panel">
+          <span class="feature-icon yellow">
+            <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 2 5.3 5.3 2-5.3 2L12 18l-2-5.7-5.3-2 5.3-2z"/></svg>
+          </span>
+          <h2>جهّز مساحتك</h2>
+          <p>خطوات بسيطة تساعدك تستفيد من وقتك:</p>
+          <ul>
+            <li><span class="tick" aria-hidden="true">✓</span> اختار مهمة واحدة تركز عليها.</li>
+            <li><span class="tick" aria-hidden="true">✓</span> حط موبايلك بعيد أو فعّل وضع التركيز.</li>
+            <li><span class="tick" aria-hidden="true">✓</span> جهّز مية وكل اللي هتحتاجه.</li>
+            <li><span class="tick" aria-hidden="true">✓</span> افتكر تاخد استراحة بعد الجلسة.</li>
+          </ul>
+          <a href="#planner" class="add-link">شوف خطة مذاكرتك ←</a>
+        </section>
+      </div>
+    </div>
+
+    <footer>
+      نوفا للدراسة <span>✦</span> معاك في كل خطوة
+      <span class="footer-left">الثانوي العام والأزهري</span>
+    </footer>
+  </div>
+</main>
+</div>
+
+<script src="question-bank.js"></script>
+<script src="lessons.js"></script>
+<script src="extra-lessons.js"></script>
+<script src="curriculum.js"></script>
+<script src="study.js"></script>
+</body></html>

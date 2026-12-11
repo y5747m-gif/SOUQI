@@ -1,15 +1,66 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="شعار نوفا">
   <defs>
-    <radialGradient id="bg" cx="50%" cy="36%" r="72%"><stop offset="0" stop-color="#182b79"/><stop offset=".62" stop-color="#090e31"/><stop offset="1" stop-color="#030619"/></radialGradient>
-    <linearGradient id="neon" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#22efff"/><stop offset=".48" stop-color="#6a62ff"/><stop offset="1" stop-color="#d35cff"/></linearGradient>
-    <filter id="glow"><feGaussianBlur stdDeviation="8" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <linearGradient id="bg" x1="86" y1="40" x2="432" y2="486" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#9377ff"/>
+      <stop offset=".45" stop-color="#6244f4"/>
+      <stop offset="1" stop-color="#33209f"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0" cy="0" r="1" gradientTransform="translate(150 96) rotate(48) scale(330)">
+      <stop stop-color="#ffd9a8" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#ffd9a8" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="page" x1="128" y1="196" x2="384" y2="392" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#f1ebff"/>
+    </linearGradient>
+    <linearGradient id="spark" x1="256" y1="58" x2="256" y2="196" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#ffe7a6"/>
+      <stop offset="1" stop-color="#ffb02e"/>
+    </linearGradient>
+    <linearGradient id="coral" x1="384" y1="176" x2="452" y2="244" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#ffb59e"/>
+      <stop offset="1" stop-color="#ff6b4f"/>
+    </linearGradient>
   </defs>
+
   <rect width="512" height="512" rx="118" fill="url(#bg)"/>
-  <circle cx="256" cy="242" r="188" fill="none" stroke="#1d42a4" stroke-width="3" opacity=".5"/>
-  <g filter="url(#glow)" fill="none" stroke="url(#neon)" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M92 183c58-34 112-29 164 28 52-57 106-62 164-28v208c-58-27-112-17-164 31-52-48-106-58-164-31V183Z" stroke-width="18"/>
-    <path d="M256 211v211" stroke-width="14"/>
+  <rect width="512" height="512" rx="118" fill="url(#glow)"/>
+
+  <g fill="none" stroke="#ffffff" stroke-opacity=".16">
+    <circle cx="256" cy="268" r="196"/>
+    <ellipse cx="256" cy="268" rx="222" ry="132" transform="rotate(-18 256 268)"/>
   </g>
-  <path d="m256 65 24 60 60 24-60 24-24 60-24-60-60-24 60-24 24-60Z" fill="#eefeff" stroke="#745bff" stroke-width="9" filter="url(#glow)"/>
-  <circle cx="128" cy="110" r="5" fill="#fff"/><circle cx="390" cy="100" r="4" fill="#27eaff"/><circle cx="420" cy="158" r="3" fill="#fff"/>
+  <g fill="#ffffff" fill-opacity=".5">
+    <circle cx="74" cy="152" r="5"/>
+    <circle cx="452" cy="352" r="6"/>
+    <circle cx="414" cy="96" r="4"/>
+  </g>
+
+  <!-- نجوم صغيرة -->
+  <path d="M104 150l8 21 21 8-21 8-8 21-8-21-21-8 21-8z" fill="#ffe7a6" opacity=".9"/>
+  <path d="M128 382l5 13 13 5-13 5-5 13-5-13-13-5 13-5z" fill="#c9fbe9" opacity=".8"/>
+
+  <!-- الكتاب المفتوح -->
+  <g>
+    <path d="M126 222c0-14 8-24 22-26 34-6 72-2 104 24v178c-32-24-70-28-104-22-14 3-22-6-22-20V222Z" fill="url(#page)"/>
+    <path d="M386 222c0-14-8-24-22-26-34-6-72-2-104 24v178c32-24 70-28 104-22 14 3 22-6 22-20V222Z" fill="url(#page)"/>
+    <path d="M256 220v178" stroke="#b7a6ff" stroke-width="9" stroke-linecap="round"/>
+    <g stroke="#8c7ae0" stroke-width="10" stroke-linecap="round" stroke-opacity=".45">
+      <path d="M162 250c26-4 48-1 66 8"/>
+      <path d="M162 292c26-4 48-1 66 8"/>
+      <path d="M162 334c26-4 48-1 66 8"/>
+      <path d="M350 250c-26-4-48-1-66 8"/>
+      <path d="M350 292c-26-4-48-1-66 8"/>
+      <path d="M350 334c-26-4-48-1-66 8"/>
+    </g>
+    <path d="M256 220c-32-26-70-30-104-24v18c32-5 68-1 96 20 28-21 64-25 96-20v-18c-34-6-72-2-104 24Z" fill="#ffffff" fill-opacity=".55"/>
+  </g>
+
+  <!-- شرارة المعرفة -->
+  <g>
+    <path d="M256 96c10 34 24 52 56 62-32 10-46 28-56 62-10-34-24-52-56-62 32-10 46-28 56-62Z" fill="url(#spark)"/>
+    <circle cx="256" cy="158" r="12" fill="#ffffff" fill-opacity=".9"/>
+  </g>
+  <circle cx="424" cy="168" r="30" fill="url(#coral)"/>
+  <circle cx="424" cy="168" r="11" fill="#ffffff" fill-opacity=".95"/>
 </svg>

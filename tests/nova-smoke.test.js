@@ -96,7 +96,7 @@ test('subject opens detailed explanation, completion, search and graded quiz',as
  d.querySelector('[data-lesson-quiz]').click();
  const answer=d.querySelector('#quiz-form input[value="0"]'); answer.checked=true;
  d.querySelector('#quiz-form').dispatchEvent(new dom.window.Event('submit',{bubbles:true,cancelable:true}));
- assert.ok(d.querySelector('.quiz-summary').textContent.includes('1 من 1'));
+ assert.ok(d.querySelector('.quiz-summary').textContent.normalize('NFC').includes('١ من ١'));
  assert.ok(d.querySelector('.quiz-feedback').textContent.includes('الركن'));
  change(dom,'#education-system','general');
  assert.ok(!d.querySelector('#lessons-app').textContent.includes('الشرط والركن'));
