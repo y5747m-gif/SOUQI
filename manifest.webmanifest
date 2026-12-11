@@ -2,25 +2,74 @@
   "id": "./",
   "name": "NOVA STUDY — منصة الدراسة الذكية",
   "short_name": "NOVA STUDY",
-  "description": "منصة تعليمية عربية ذكية لتنظيم المذاكرة والملفات والاختبارات ومتابعة الإنجاز.",
+  "description": "مساحة لتنظيم المذاكرة والوصول للمصادر الرسمية للثانوية العامة المصرية.",
   "lang": "ar",
   "dir": "rtl",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
-  "display_override": ["window-controls-overlay", "standalone", "minimal-ui"],
+  "display_override": [
+    "window-controls-overlay",
+    "standalone",
+    "minimal-ui"
+  ],
   "orientation": "any",
   "background_color": "#03071B",
   "theme_color": "#070B24",
-  "categories": ["education", "productivity"],
+  "categories": [
+    "education",
+    "productivity"
+  ],
   "icons": [
-    {"src": "nova-icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"},
-    {"src": "nova-icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable"},
-    {"src": "nova-icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable"}
+    {
+      "src": "nova-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "nova-icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "nova-icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
   ],
   "shortcuts": [
-    {"name": "موادي", "short_name": "المواد", "url": "./index.html#subjects", "icons": [{"src": "nova-icon-192.png", "sizes": "192x192"}]},
-    {"name": "خطة المذاكرة", "short_name": "الخطة", "url": "./index.html#planner", "icons": [{"src": "nova-icon-192.png", "sizes": "192x192"}]},
-    {"name": "الاختبارات", "short_name": "اختبارات", "url": "./index.html#tests", "icons": [{"src": "nova-icon-192.png", "sizes": "192x192"}]}
+    {
+      "name": "المناهج والمواد",
+      "url": "./index.html#curriculum",
+      "icons": [
+        {
+          "src": "nova-icon-192.png",
+          "sizes": "192x192"
+        }
+      ]
+    },
+    {
+      "name": "خطة المذاكرة",
+      "url": "./index.html#planner",
+      "icons": [
+        {
+          "src": "nova-icon-192.png",
+          "sizes": "192x192"
+        }
+      ]
+    },
+    {
+      "name": "الامتحانات",
+      "url": "./index.html#exams",
+      "icons": [
+        {
+          "src": "nova-icon-192.png",
+          "sizes": "192x192"
+        }
+      ]
+    }
   ]
 }
