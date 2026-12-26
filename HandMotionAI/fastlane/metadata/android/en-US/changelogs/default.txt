@@ -1,0 +1,1 @@
+First release: custom gesture recording studio, personal gesture library, gesture sequences, on-device DTW classifier, offline recognition.

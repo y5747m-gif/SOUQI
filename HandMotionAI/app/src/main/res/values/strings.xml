@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">HandMotion AI</string>
+    <string name="tagline">Your phone learns the way you move.</string>
+    <string name="philosophy">Users don\'t learn how to control HandMotion AI. HandMotion AI learns how users want to control their phones.</string>
+
+    <string name="studio_title">Gesture Studio</string>
+    <string name="studio_create">Create New Gesture</string>
+    <string name="studio_record">Start Recording</string>
+    <string name="studio_stop">Stop Sample</string>
+    <string name="studio_save">Save Gesture</string>
+
+    <string name="library_title">My Gestures</string>
+    <string name="testing_lab_title">Testing Lab</string>
+    <string name="sequence_title">Gesture Sequences</string>
+
+    <string name="notif_detection_channel">Gesture detection</string>
+    <string name="notif_detection_text">Watching for your gestures</string>
+
+    <string name="permission_camera_rationale">HandMotion AI needs the camera to see your hand and learn your gestures. Video never leaves your device — all recognition is on-device and offline.</string>
+    <string name="permission_notifications_rationale">Needed to show the ongoing notification while gesture detection is active.</string>
+
+    <string name="model_missing_title">Hand model missing</string>
+    <string name="model_missing_body">The on-device hand-tracking model (hand_landmarker.task) is not bundled in this build. Run tools/fetch_models.sh before building, or place the file in app/src/main/assets. Recognition cannot run without it.</string>
+
+    <string name="export_title">Export library</string>
+    <string name="import_title">Import library</string>
+    <string name="accessibility_service_description">Executes system actions bound to your gestures (back, home, scroll, screenshot, lock). It never reads your screen content.</string>
+</resources>
