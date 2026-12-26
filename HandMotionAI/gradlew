@@ -1,0 +1,11 @@
+#!/bin/sh
+# Gradle wrapper bootstrap. The gradle-wrapper.jar is fetched by
+# tools/setup_gradle_wrapper.sh (run once) or by Android Studio on open.
+# If the jar is missing, this script tells you how to obtain it.
+if [ ! -f "gradle/wrapper/gradle-wrapper.jar" ]; then
+  echo "gradle-wrapper.jar not found." >&2
+  echo "Run:  bash tools/setup_gradle_wrapper.sh" >&2
+  echo "or open this project in Android Studio (it provisions the wrapper)." >&2
+  exit 1
+fi
+exec java -jar gradle/wrapper/gradle-wrapper.jar "$@"

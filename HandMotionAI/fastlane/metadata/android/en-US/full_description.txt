@@ -1,0 +1,5 @@
+HandMotion AI learns how YOU move — no predefined gestures, ever.
+
+Record any hand movement a few times, bind it to an action, and your phone obeys. Launch apps, play or pause music, change volume or brightness, take photos, scroll, go back, open settings, or run your own multi-step action sequences. Chain gestures into commands. Test everything in the on-device Testing Lab before you trust it.
+
+Fully on-device, private, offline after install. No video is ever stored or uploaded.
